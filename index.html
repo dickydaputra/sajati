@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Saya</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #555;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: #007BFF;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Website Saya</h1>
+    <p>Template Web Sederhana</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Tentang</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Selamat Datang</h2>
+        <p>Ini adalah template website siap pakai.</p>
+        <button onclick="halo()">Klik Saya</button>
+    </div>
+
+    <div class="card">
+        <h2>Fitur</h2>
+        <ul>
+            <li>Responsive</li>
+            <li>Sederhana</li>
+            <li>Mudah diedit</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Website Saya</p>
+</footer>
+
+<script>
+    function halo() {
+        alert("Halo! Web kamu sudah jalan 🚀");
+    }
+</script>
+
+</body>
+</html>
